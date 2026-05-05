@@ -45,7 +45,7 @@ class HomeScreen extends StatelessWidget {
             const Icon(
               Icons.apps,
               size: 90,
-              color: Colors.blue,
+              color: Color.fromARGB(255, 122, 164, 198),
             ),
             const SizedBox(height: 20),
             Text(
@@ -55,7 +55,7 @@ class HomeScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             const Text(
-              'This is now a multi-page Flutter app with navigation, counter features, and an about page.',
+              'This is now multi-page Flutter app with navigation, counter features, and an about page.',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 16),
             ),
